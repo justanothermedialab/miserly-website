@@ -29,6 +29,10 @@ fs.cpSync(pagesSrc, path.join(docs, 'pages'), { recursive: true });
 // The front page's tab: "Miserly Guide" alone, not "<its heading> | Miserly Guide".
 const front = path.join(docs, 'pages/index.md');
 fs.writeFileSync(front, fs.readFileSync(front, 'utf8').replace(/^---\r?\n/, '---\nhead:\n  - tag: title\n    content: Miserly Guide\n'));
+// The Actual page's tab says "Actual Budget", the words people search for ("Actual" alone matches
+// nothing); its heading and sidebar label stay "Coming from Actual".
+const actual = path.join(docs, 'pages/switching-from-actual.md');
+if (fs.existsSync(actual)) fs.writeFileSync(actual, fs.readFileSync(actual, 'utf8').replace(/^---\r?\n/, '---\nhead:\n  - tag: title\n    content: Switching from Actual Budget | Miserly Guide\n'));
 // Each page's own description for search results (else every page carries the guide's one line).
 // A page with a `description:` of its own keeps it; a page not listed here gets the guide's line.
 const descriptions = {
