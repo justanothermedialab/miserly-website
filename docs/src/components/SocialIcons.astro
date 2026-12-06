@@ -7,7 +7,7 @@ import Default from '@astrojs/starlight/components/SocialIcons.astro';
 
 <a class="mw-link" href="/">Home</a>
 <a class="mw-link" href="https://github.com/justanothermedialab/miserly/releases">Release notes</a>
-<a class="mw-btn" href="/#download">Download</a>
+<a class="mw-btn" href="/#download" aria-label="Download for Windows or Docker"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg><i class="pipe" aria-hidden="true"></i><svg class="dk" viewBox="0 0 1251.74 754.67" aria-hidden="true"><path fill="currentColor" d="m1077.76 0c-75.81 0-137.27 61.46-137.27 137.27-.01-75.81-61.47-137.27-137.28-137.27h-173.98v110.51c0 84.77 68.72 153.49 153.49 153.49h86.97v82.26h-84.37c-131.59 0-238.28-106.66-238.28-238.25v-108.01h-323.58c-123.42 0-223.46 100.03-223.46 223.43v307.8c0 123.4 100.04 223.43 223.46 223.43h561.87c123.42 0 223.46-100.03 223.46-223.43v-267.23h89.46c84.77 0 153.49-68.72 153.49-153.49v-110.51z"/></svg>Download</a>
 <Default />
 
 <style>
@@ -29,7 +29,12 @@ import Default from '@astrojs/starlight/components/SocialIcons.astro';
 		font: 600 15px/1 var(--sl-font);
 		text-decoration: none;
 		white-space: nowrap;
+		gap: 10px;
 	}
+	/* As the landing's nav: Windows' mark | Docker's own one-colour mark (shape unaltered), then the word. */
+	.mw-btn svg { width: 15px; height: 15px; flex: none; }
+	.mw-btn svg.dk { width: 22px; height: 13px; }
+	.mw-btn .pipe { width: 1px; height: 16px; background: currentColor; opacity: .45; margin: 0 -2px; }
 	.mw-btn:hover { filter: brightness(1.25); }
 	:global(:root:not([data-theme='light'])) .mw-btn:hover { filter: brightness(0.9); }
 </style>

@@ -83,8 +83,12 @@ h1 span { display: block; }
 .btn.primary { background: var(--btn); color: var(--btn-on); }
 .btn.outline { box-shadow: inset 0 0 0 2px var(--line); color: var(--on); }
 .btn svg { width: 15px; height: 15px; }
-/* The nav's Download: Windows' mark | Docker's mark (docker.com/app/uploads/brand/logo/docker-mark-ether.svg, one colour, unaltered shape). */
-.btn.dl-both svg.dk { width: 22px; height: 13px; }
+/* Docker's own one-colour mark (docker.com/app/uploads/brand/logo/docker-mark-ether.svg, shape unaltered) wherever Docker is an action:
+   the nav's Download (Windows' mark | Docker's), the hero's and section 7's "Run it on Docker", section 10's Docker link. */
+.btn svg.dk, .p-btn svg.dk { width: 22px; height: 13px; flex: none; }
+.arr i svg.dk { width: 20px; height: 12px; }
+/* GitHub's mark (as on the nav's button) wherever GitHub is an action: section 9's two buttons, section 10's source link. */
+.z-btn svg.gh { width: 16px; height: 16px; flex: none; } .arr i svg.gh { width: 16px; height: 16px; }
 .btn.dl-both .pipe { width: 1px; height: 16px; background: currentColor; opacity: .45; margin: 0 -2px; }
 .btn.primary:hover, .p-btn:hover, .z-btn:hover { filter: brightness(1.25); }
 [data-ground='ink'] .btn.primary:hover, [data-ground='ink'] .p-btn:not(.outl):hover, [data-ground='ink'] .z-btn:hover { filter: brightness(.9); }
@@ -227,7 +231,7 @@ h2 { font: 400 40px/1.15 var(--display); letter-spacing: -0.015em; margin: 0; }
 .s8 { padding: 104px 0; }
 .s8 .lead { max-width: 720px; margin-top: 24px; }
 .s8 .acts { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-.z-btn { display: inline-flex; align-items: center; height: 50px; padding: 0 20px; border-radius: 8px; font: 600 16px/1 var(--sans); background: var(--btn); color: var(--btn-on); }
+.z-btn { display: inline-flex; align-items: center; gap: 10px; height: 50px; padding: 0 20px; border-radius: 8px; font: 600 16px/1 var(--sans); background: var(--btn); color: var(--btn-on); }
 .z-btn.outl { background: none; color: var(--on); box-shadow: inset 0 0 0 2px var(--line); }
 
 /* 9. Questions */
