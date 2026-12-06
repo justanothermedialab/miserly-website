@@ -89,6 +89,8 @@ h1 span { display: block; }
 .arr i svg.dk { width: 20px; height: 12px; }
 /* GitHub's mark (as on the nav's button) wherever GitHub is an action: section 9's two buttons, section 10's source link. */
 .z-btn svg.gh { width: 16px; height: 16px; flex: none; } .arr i svg.gh { width: 16px; height: 16px; }
+/* "Read the guide": Miserly's diamond, one colour like the Docker and GitHub marks beside it. */
+.arr i svg.mk { width: 17px; height: 17px; }
 .btn.dl-both .pipe { width: 1px; height: 16px; background: currentColor; opacity: .45; margin: 0 -2px; }
 .btn.primary:hover, .p-btn:hover, .z-btn:hover { filter: brightness(1.25); }
 [data-ground='ink'] .btn.primary:hover, [data-ground='ink'] .p-btn:not(.outl):hover, [data-ground='ink'] .z-btn:hover { filter: brightness(.9); }
