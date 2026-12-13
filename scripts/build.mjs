@@ -82,13 +82,13 @@ for (const [file, anchor] of Object.entries(need)) {
 	if (anchor && !fs.readFileSync(f, 'utf8').includes(`id="${anchor}"`)) throw new Error(`/${path.dirname(file)}/ has no #${anchor}.`);
 }
 
-// 5. sitemap.xml: the landing and every page of the guide.
-const today = new Date().toISOString().slice(0, 10);
+// 5. sitemap.xml: the landing and every page of the guide. No <lastmod>: the site is rebuilt every day, so a build
+// date called every page changed daily, and search engines ignore dates that aren't true.
 const slugs = fs.readdirSync(pagesSrc).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, '')).sort();
 const urls = ['/', ...slugs.map((s) => (s === 'index' ? '/docs/' : `/docs/${s}/`)), '/docs/privacy/'];
 fs.writeFileSync(path.join(out, 'sitemap.xml'),
 	'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-	urls.map((u) => `\t<url><loc>https://miserly.jamlab.in${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') +
+	urls.map((u) => `\t<url><loc>https://miserly.jamlab.in${u}</loc></url>`).join('\n') +
 	'\n</urlset>\n');
 
 // 6. Before the release: a noindex tag in every page, and robots.txt without the sitemap. Crawling
