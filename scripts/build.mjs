@@ -38,6 +38,7 @@ if (fs.existsSync(actual)) fs.writeFileSync(actual, fs.readFileSync(actual, 'utf
 const descriptions = {
 	'quick-start': 'From opening Miserly to your first transaction on Windows: set it up, add an account and type what you spent.',
 	install: 'Install Miserly on Windows from the Microsoft Store or as a portable zip, or run it on a home server with Docker.',
+	phone: 'Open Miserly on your phone from a Docker install: what you need, adding it to the Home screen, and adding or changing transactions there.',
 	'switching-from-actual': 'Bring your accounts and their whole history across from Actual Budget. See everything before it is saved, and undo the import if you change your mind.',
 	accounts: 'Add, edit and close accounts in Miserly: savings, credit cards, fixed deposits, mutual funds, PPF, EPF, NPS, property and loans.',
 	transactions: 'Add, edit and find transactions in Miserly, move money between your accounts, and sort out what is waiting in To categorize.',
@@ -74,8 +75,8 @@ fs.cpSync(path.join(docs, 'dist'), path.join(out, 'docs'), { recursive: true });
 fs.rmSync(path.join(out, 'docs/404.html'), { force: true });
 
 // 4. The landing links into the guide: fail the build if a page or the Docker anchor it needs is gone.
-const need = { 'docs/index.html': null, 'docs/install/index.html': 'docker', 'docs/people-and-sharing/index.html': null,
-	'docs/your-data/index.html': null, 'docs/switching-from-actual/index.html': null, 'docs/privacy/index.html': null };
+const need = { 'docs/index.html': null, 'docs/install/index.html': 'docker', 'docs/phone/index.html': null, 'docs/people-and-sharing/index.html': null,
+	'docs/your-data/index.html': 'backups', 'docs/switching-from-actual/index.html': null, 'docs/privacy/index.html': null };
 for (const [file, anchor] of Object.entries(need)) {
 	const f = path.join(out, file);
 	if (!fs.existsSync(f)) throw new Error(`The landing links to /${path.dirname(file)}/, which the guide no longer has.`);

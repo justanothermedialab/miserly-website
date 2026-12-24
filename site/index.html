@@ -31,7 +31,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Miserly","url":"https://miserly.jamlab.in/",
  "description":"Expense and net worth tracker. Bank accounts, cards, stocks, mutual funds, property and loans in one net worth, in the currency you choose. PPF, EPF, NPS and lakhs and crores are built in too. You type each transaction and what your investments are worth; Miserly adds them into one net worth.",
- "applicationCategory":"FinanceApplication","operatingSystem":"Windows 10, Windows 11, Docker","softwareVersion":"26.11.0",
+ "applicationCategory":"FinanceApplication","operatingSystem":"Windows 10, Windows 11, Docker",
  "offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"license":"https://www.gnu.org/licenses/agpl-3.0.html",
  "downloadUrl":"https://github.com/justanothermedialab/miserly/releases/latest","codeRepository":"https://github.com/justanothermedialab/miserly",
  "sameAs":["https://github.com/justanothermedialab/miserly","https://apps.microsoft.com/detail/9NV8FTQ2SBX3"],
@@ -152,7 +152,7 @@
 		<div class="r"><dt>Bank logins</dt><dd><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 5l12 12M17 5 5 17" fill="none" stroke="currentColor" stroke-width="2"/></svg>Never asked for</dd></div>
 		<div class="r"><dt>SMS, email and statements</dt><dd><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 5l12 12M17 5 5 17" fill="none" stroke="currentColor" stroke-width="2"/></svg>Never read</dd></div>
 		<div class="r"><dt>Where it is kept</dt><dd><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11.5 9 16.5 18 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>One file on your computer, or on your own server</dd></div>
-		<div class="r"><dt>Backups</dt><dd><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11.5 9 16.5 18 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Copy the file. Miserly also saves a copy before an update changes it.</dd></div>
+		<div class="r"><dt>Backups</dt><dd><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11.5 9 16.5 18 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>One every day, and the last 10 are kept.</dd></div>
 		<div class="r"><dt>Internet</dt><dd><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11.5 9 16.5 18 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>The Windows app works offline.</dd></div>
 	</dl>
 </div></section>
@@ -172,9 +172,9 @@
 	<p class="lead">Both are free.</p>
 	<div class="two">
 		<div><p class="p-name">Windows app</p><p class="p-big">On your own computer</p><div class="dl-pair"><a class="ms-badge" href="https://apps.microsoft.com/detail/9NV8FTQ2SBX3"><img width="183" height="50" src="img/ms-store-badge-dark.svg" data-light="img/ms-store-badge-dark.svg" data-dark="img/ms-store-badge-light.svg" alt="Download from the Microsoft Store"></a><a class="alt-dl" href="https://github.com/justanothermedialab/miserly/releases/latest"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg><span>Or the portable zip for Windows</span></a></div><hr class="p-rule">
-			<ul class="checks"><li>Works offline</li><li>Your data is one file on your computer</li><li>Windows 10 and 11</li><li>Preview 26.11.0</li></ul></div>
+			<ul class="checks"><li>Works offline</li><li>Your data is one file on your computer</li><li>Windows 10 and 11</li><li>Preview</li></ul></div>
 		<div><p class="p-name">Docker</p><p class="p-big">On your own server</p><div class="dl-pair"><a class="p-btn outl" href="/docs/install/#docker"><svg class="dk" width="22" height="13" viewBox="0 0 1251.74 754.67" aria-hidden="true"><path fill="currentColor" d="m1077.76 0c-75.81 0-137.27 61.46-137.27 137.27-.01-75.81-61.47-137.27-137.28-137.27h-173.98v110.51c0 84.77 68.72 153.49 153.49 153.49h86.97v82.26h-84.37c-131.59 0-238.28-106.66-238.28-238.25v-108.01h-323.58c-123.42 0-223.46 100.03-223.46 223.43v307.8c0 123.4 100.04 223.43 223.46 223.43h561.87c123.42 0 223.46-100.03 223.46-223.43v-267.23h89.46c84.77 0 153.49-68.72 153.49-153.49v-110.51z"/></svg>Run it on Docker</a><a class="alt-dl" href="https://github.com/justanothermedialab/miserly/pkgs/container/miserly"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M8 1.5 14 4.75v6.5L8 14.5 2 11.25v-6.5ZM2 4.75 8 8l6-3.25M8 8v6.5"/></svg><span>Or the image on GitHub</span></a></div><hr class="p-rule">
-			<ul class="checks"><li>Each person signs in to their own accounts</li><li>Open it from a browser on your network</li><li>Your data stays on your server</li><li>Any computer with Docker, ARM too</li></ul></div>
+			<ul class="checks"><li>Each person signs in to their own accounts</li><li>Open it on your computers and your phone</li><li>Your data stays on your server</li><li>Any computer with Docker, ARM too</li></ul></div>
 	</div>
 </div></section>
 
@@ -195,9 +195,11 @@
 			<div class="a"><p>Nothing. Miserly is free and open source under the AGPL-3.0. If it's useful to you, you can <a href="https://github.com/sponsors/varunnjbehera">sponsor it on GitHub</a>; the app never asks.</p></div></details>
 		<details class="q"><summary><small>04/</small><span>Can my family use one install?</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path class="v" d="M8 2v12" stroke="currentColor" stroke-width="1.2"/><path d="M2 8h12" stroke="currentColor" stroke-width="1.2"/></svg></i></summary>
 			<div class="a"><p>Yes, on a home server with Docker. Each person has their own login, and their accounts stay private until they share one. A shared account counts in each holder's net worth. <a href="/docs/people-and-sharing/">How sharing works</a></p></div></details>
-		<details class="q"><summary><small>05/</small><span>How do I back up?</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path class="v" d="M8 2v12" stroke="currentColor" stroke-width="1.2"/><path d="M2 8h12" stroke="currentColor" stroke-width="1.2"/></svg></i></summary>
-			<div class="a"><p>Close Miserly and copy <code>miserly.db</code> to another drive, a USB stick or a cloud folder. To restore, copy it back. Miserly also saves a copy of the file before an update changes it. <a href="/docs/your-data/">Your data, in the guide</a></p></div></details>
-		<details class="q"><summary><small>06/</small><span>I use Actual Budget. Can I bring my data?</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path class="v" d="M8 2v12" stroke="currentColor" stroke-width="1.2"/><path d="M2 8h12" stroke="currentColor" stroke-width="1.2"/></svg></i></summary>
+		<details class="q"><summary><small>05/</small><span>Can I use it on my phone?</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path class="v" d="M8 2v12" stroke="currentColor" stroke-width="1.2"/><path d="M2 8h12" stroke="currentColor" stroke-width="1.2"/></svg></i></summary>
+			<div class="a"><p>Yes, if you run it with Docker. Open its address in your phone's browser: Miserly has a layout made for phones. The Windows app can't be opened from a phone. <a href="/docs/phone/">On your phone, in the guide</a></p></div></details>
+		<details class="q"><summary><small>06/</small><span>How do I back up?</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path class="v" d="M8 2v12" stroke="currentColor" stroke-width="1.2"/><path d="M2 8h12" stroke="currentColor" stroke-width="1.2"/></svg></i></summary>
+			<div class="a"><p>Miserly makes a backup every day and keeps the last 10, in a folder called <code>backups</code> next to your data file. They're on the same disk, so copy the newest one to a USB stick or a cloud folder now and then. <a href="/docs/your-data/#backups">Backups, and how to go back to one</a></p></div></details>
+		<details class="q"><summary><small>07/</small><span>I use Actual Budget. Can I bring my data?</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><path class="v" d="M8 2v12" stroke="currentColor" stroke-width="1.2"/><path d="M2 8h12" stroke="currentColor" stroke-width="1.2"/></svg></i></summary>
 			<div class="a"><p>Yes. Export your data from Actual's Settings, then choose the file in Miserly's Settings, Import. Accounts, transactions, categories, payees and transfers come across; budgets, rules and schedules don't, since Miserly doesn't have them. You can undo the last import. <a href="/docs/switching-from-actual/">Coming from Actual</a></p></div></details>
 	</div>
 </div></section>
@@ -216,8 +218,8 @@
 
 <footer data-sec="11">
 	<div class="wrap small">
-		<p>Preview 26.11.0, for Windows 10 and 11 and Docker. Values are what you type: prices are not fetched.</p>
-		<p>Miserly has no envelope budgets, no bank sync, no rules or scheduled transactions, no split transactions and no phone layout. If you need those, Actual Budget and others do them well.</p>
+		<p>Preview, for Windows 10 and 11 and Docker. Values are what you type: prices are not fetched.</p>
+		<p>Miserly has no envelope budgets, no bank sync, no rules or scheduled transactions, and no split transactions. If you need those, Actual Budget and others do them well.</p>
 	</div>
 	<div class="fband"><div class="wrap"><span>AGPL-3.0. Built with AI assistance.</span><a href="https://github.com/justanothermedialab/miserly">GitHub</a><a href="/docs/">Guide</a><a href="https://github.com/justanothermedialab/miserly/releases">Release notes</a><a href="/docs/privacy/">Privacy</a><a href="https://github.com/justanothermedialab/miserly/blob/main/LICENSE">Licence</a><a href="https://github.com/sponsors/varunnjbehera">Sponsor</a><span>© 2026 <a href="https://www.jamlab.in/">JAM Lab</a></span><div class="sw" role="group" aria-label="Theme"><button type="button" data-theme-mode="dark" aria-label="Dark" title="Dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 9.5A5.5 5.5 0 0 1 6.5 3 5.5 5.5 0 1 0 13 9.5z"/></svg></button><button type="button" data-theme-mode="system" aria-label="System" title="System"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="8" rx="1"/><path d="M8 11v3M5.5 14h5"/></svg></button><button type="button" data-theme-mode="light" aria-label="Light" title="Light"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3.05 3.05l1.06 1.06M11.89 11.89l1.06 1.06M3.05 12.95l1.06-1.06M11.89 4.11l1.06-1.06"/></svg></button></div></div></div>
 </footer>
