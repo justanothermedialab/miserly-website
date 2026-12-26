@@ -228,6 +228,16 @@ h2 { font: 400 40px/1.15 var(--display); letter-spacing: -0.015em; margin: 0; }
 .checks li { position: relative; padding-left: 24px; font-size: 15px; line-height: 20px; }
 .checks li + li { margin-top: 8px; }
 .checks li::before { content: ''; position: absolute; left: 1px; top: 4px; width: 11px; height: 6px; border: solid var(--on); border-width: 0 0 1.2px 1.2px; transform: rotate(-45deg); }
+/* Under the two: the phone, off the strip's bottom edge just below its chart. */
+.strip { display: flex; align-items: center; justify-content: space-between; gap: 32px; width: min(934px, 100%); height: 337px; margin: 16px auto 0; padding: 0 116px 0 32px; overflow: hidden; text-align: left; background: var(--t7); border-radius: 20px; }
+.strip .p-big { margin: 0 0 10px; } .strip p + p { margin: 0; font-size: 16px; line-height: 24px; color: var(--on-2); }
+/* The phone is the release post's: its edge, side buttons and status bar, all sized from its width. */
+:root { --ph-bar: #ebebeb; --ph-ink: #1b1b1b; --ph-edge: #1b1b1d; --ph-cam: #111; } [data-theme='dark'] { --ph-bar: #0f0f0f; --ph-ink: #f0f0f0; --ph-edge: #2a2a2d; --ph-cam: #2f2f33; }
+.ph { --w: 240px; position: relative; flex: none; align-self: flex-start; box-sizing: border-box; width: var(--w); margin-top: 28px; padding: calc(var(--w) * .022) calc(var(--w) * .022) 0; background: var(--ph-edge); border-radius: calc(var(--w) * .135) calc(var(--w) * .135) 0 0; box-shadow: var(--lift-shade); }
+.ph::before, .ph::after { content: ''; position: absolute; right: -2px; width: 3px; border-radius: 0 2px 2px 0; background: #2b2b2e; } [data-theme='dark'] .ph::before, [data-theme='dark'] .ph::after { background: #4a4a4e; }
+.ph::before { top: calc(var(--w) * .443); height: calc(var(--w) * .232); } .ph::after { top: calc(var(--w) * .759); height: calc(var(--w) * .126); }
+.ph .sc { overflow: hidden; border-radius: calc(var(--w) * .115) calc(var(--w) * .115) 0 0; background: var(--ph-bar); color: var(--ph-ink); font-family: var(--sans); }
+.ph .sc > * { display: block; width: 100%; height: auto; }
 
 /* 8. Open source */
 .s8 { padding: 104px 0; }
@@ -310,6 +320,7 @@ h2 { font: 400 40px/1.15 var(--display); letter-spacing: -0.015em; margin: 0; }
 	.inv, .tiles, .two { grid-template-columns: 1fr; }
 	.inv { gap: 40px; }
 	.two > div + div { border-left: 0; border-top: 1px solid var(--t7-rule); }
+	.strip { padding-right: 32px; }
 	.sec { padding: 72px 0; } h2 { font-size: 32px; }
 	.tiles .extra { padding: 4px 4px 0; }
 	/* Section 1's two groups stack, each zoomed on its own. */
@@ -337,6 +348,8 @@ h2 { font: 400 40px/1.15 var(--display); letter-spacing: -0.015em; margin: 0; }
 	.card { left: calc(var(--L) - 8px); bottom: 20px; }
 	.tabs { gap: 4px; } .tabs button { height: 40px; padding: 0 12px; font-size: 15px; }
 	.s8 .acts { flex-direction: column; align-items: center; }
+	.strip { flex-direction: column; justify-content: flex-start; align-items: stretch; gap: 0; height: auto; padding: 32px 32px 0; }
+	.ph { --w: min(272px, 100vw - 128px); align-self: center; margin: 30px 0 calc(var(--w) * -.19); }
 	/* Section 6's rows are 1080 px wide: zoomed to the phone they'd be unreadable (a third of their size), so they
 	   stop at half size and fade out at the screen's edge, the name and the share still readable. */
 	.m3-s6 { --fit-min: .5; }
